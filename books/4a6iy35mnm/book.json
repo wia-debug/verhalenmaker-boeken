@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "id": "4a6iy35mnm",
+ "title": "Het LeugenParadijs",
+ "look": {
+  "cover": "#3a86ff",
+  "paper": "#fffaf0",
+  "pattern": "none",
+  "patternColor": "#3a86ff",
+  "scene": "wood",
+  "sceneColor": "#23255e",
+  "scenePattern": "stars",
+  "font": "andika",
+  "ratio": "square",
+  "textOn": false,
+  "textWhere": "page"
+ },
+ "cover": {
+  "image": "qcre4fwysn86",
+  "narration": null,
+  "narrDur": 0,
+  "sfx": [],
+  "focus": {
+   "x": 100,
+   "y": 50
+  }
+ },
+ "pages": [
+  {
+   "id": "28s9xswf",
+   "image": "25fujy4pyfub",
+   "fit": "cover",
+   "text": "",
+   "textPos": "bottom",
+   "textSize": 1,
+   "textColor": "#2b2b3a",
+   "narration": null,
+   "narrDur": 0,
+   "sfx": [],
+   "focus": {
+    "x": 99.8,
+    "y": 50
+   }
+  }
+ ],
+ "customSfx": [],
+ "updatedAt": 1797945198193,
+ "media": {
+  "qcre4fwysn86": "m/qcre4fwysn86.jpg",
+  "25fujy4pyfub": "m/25fujy4pyfub.jpg"
+ }
+}
